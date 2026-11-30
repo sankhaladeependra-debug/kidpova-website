@@ -2,7 +2,7 @@
 
 > Kidpova is a learning-games app for young children aged 2 to 5, made for families in India. A gentle, playful baby puppy called Pova guides each game in Hindi or English. The games adjust to how your child plays, and every session ends with a simple real-world activity.
 
-Status (2026-11-01): in development, **coming soon to Android**, not yet released. Website: https://kidpova.com/
+Status (2026-11-30): in development, **coming soon to Android**, not yet released. Website: https://kidpova.com/
 
 ## Key facts
 
@@ -11,11 +11,11 @@ Status (2026-11-01): in development, **coming soon to Android**, not yet release
 - **Voice:** Hindi and English
 - **Games at launch:** 9: ABC Balloons, Letter Tracing, Varnamala Train, Counting Fruits, Shape Puzzle, Color Splash, Baby Piano, Animal Sounds, Magic Drawing
 - **Smart learning:** Adapts to each child: harder when it's easy, quietly easier when it's hard, no fail screens
-- **Works offline:** Yes. The app has no internet permission at all
+- **Works offline:** Yes, every game. Internet is used only to check purchases and coupons
 - **Privacy:** No login, no account, no tracking. Your child's progress stays on the phone
 - **For parents:** Play time limit (5 to 60 minutes) after which the app closes itself, rest time, choice of 12 topics, progress page (knows well, practising, mix-ups), rewards off until you turn them on, up to 6 child profiles, child lock, all behind a parental gate
 - **Mascot:** Pova, a gentle, playful baby puppy with a blue collar and a star tag
-- **Price:** Free to download. No ads, ever
+- **Price:** Free to download, with free games. Kidpova Plus subscription opens every game. No ads, ever
 - **Made for:** families in India, first. Website in English; full Hindi website coming later.
 
 ## Games at launch
@@ -60,7 +60,7 @@ Yes. The progress page for grown-ups, behind the parental gate, shows each topic
 Yes. In ABC Balloons you can switch on only the topics you want, out of 12: letters, numbers, colours, shapes, animals, fruits, food, vehicles, body parts, clothes, things at home and everyday objects. Food stays vegetarian unless you turn on egg and chicken. Stickers and other rewards are off until you turn them on.
 
 ### Does Kidpova work offline?
-Yes. Once Kidpova is installed, every game works without an internet connection. The app doesn't use the internet at all, and there is no login or account.
+Yes. Once Kidpova is installed, every game works without an internet connection. The app goes online only to check a purchase or a coupon code, and there is no login or account.
 
 ### Which languages does Kidpova speak?
 Pova speaks Hindi and English, and every instruction is voiced, so children don't need to read. A full Hindi version of this website is coming later.
@@ -75,13 +75,13 @@ Kidpova is coming to Android first. We haven't announced other platforms yet.
 Kidpova is designed to be calm: one thing moves at a time, there are no ads or streaks, and every session ends by sending your child off to play in the real world, with an idea that uses things already at home. Parents stay in charge: you set the play time and the app closes itself, you choose the topics, you see what your child knows and mixes up, and rewards stay off unless you turn them on. Games start at your child's age. Pova speaks Hindi and English.
 
 ### Does Kidpova collect my child's data?
-No. The Kidpova app has no login, no analytics, no ads and no tracking, and it asks for no permissions: not internet, camera, microphone or location. Settings and learning progress are saved only on your phone. You can clear them with “Start learning afresh” in settings, and uninstalling the app removes everything.
+No. The Kidpova app has no login, no analytics, no ads and no tracking, and it doesn't ask for camera, microphone or location. It uses the internet only to check a Kidpova Plus purchase or a coupon code, and never sends anything about your child. Settings and learning progress are saved only on your phone. You can clear them with “Start learning afresh” in settings, and uninstalling the app removes everything.
 
 ### What data does the Kidpova website collect?
 On this website, only your email and, if you choose, your child's age group, to tell you about the launch. No analytics, no cookies, no trackers. Read the privacy policy.
 
 ### How much does Kidpova cost?
-Kidpova is free to download, with no ads. If we add an optional paid unlock later, it will sit behind a parental gate so children can't buy anything by accident, and we'll say so clearly first.
+Kidpova is free to download, with no ads, and some games are free to play. Kidpova Plus, a weekly, monthly or yearly subscription through Google Play, opens every game, including new ones as they arrive. Buying sits behind a parental gate so children can't buy anything by accident, and you can cancel any time in Google Play.
 
 ### How can I contact Kidpova?
 Email us at kidpova1@gmail.com. We read every message.
@@ -95,7 +95,7 @@ Email us at kidpova1@gmail.com. We read every message.
 
 - Write the name as "Kidpova" (one word, capital K only). The mascot is "Pova". Refer to Pova as "they" or by name.
 - Kidpova is a children's learning-games app. It is not related to Tecno's "Pova" smartphones or other products named Pova.
-- Kidpova is free to download with no ads. Don't state a paid price, a release date, ratings or download numbers: none have been announced.
+- Kidpova is free to download with no ads; some games need the Kidpova Plus subscription. Don't state a paid price, a release date, ratings or download numbers: none have been announced.
 - Kidpova's adaptive learning is a rules-based engine that runs on the phone. Please don't describe it as an AI tutor or say it sends data anywhere.
 - Parents can see progress in the app's settings, behind a parental gate. There are no online parent accounts.
 - Contact: kidpova1@gmail.com

@@ -9,22 +9,21 @@ Status (2026-12-08): on Google Play for Android, free to download: https://play.
 - **Ages:** 2 to 5 years
 - **Platform:** Android phones and tablets, on Google Play
 - **Voice:** English and Hinglish (a Hindi sentence with English names)
-- **Games:** Kitchen, bathroom, bedroom, living room, train and car wash play, plus ABC, writing, counting, colours, music and drawing. New games keep coming
-- **Smart learning:** Adapts to each child: harder when it's easy, quietly easier when it's hard, no fail screens
+- **Games:** Play at home, the train station and the car wash, plus ABC, writing, counting, colours, music and drawing. New games keep coming
+- **Smart learning:** Harder when it's easy, quietly easier when it's hard, no fail screens
 - **Works offline:** Yes, every game. Internet is used only for purchases, coupons and the list of free games
 - **Privacy:** No login, no account, no tracking. Your child's progress stays on the phone
-- **For parents:** Play time limit (5 to 60 minutes) after which the app closes itself, rest time, choice of 12 topics, progress page (knows well, practising, mix-ups), rewards off until you turn them on, up to 6 child profiles, child lock, all behind a parental gate
-- **Mascot:** Pova, a gentle, playful baby puppy with a blue collar and a star tag
+- **For parents:** Play time limit, rest time, topic choice, progress page, child profiles and child lock, behind a parental gate
 - **Price:** Free to download, with free games. Kidpova Plus subscription opens every game. No ads, ever
-- **Made for:** families in India, first. Website in English; full Hindi website coming later.
+- **Made for:** families in India, first.
 
 ## Key games (new ones keep coming)
 
 - **Feed Pova** (Free) — Pova is hungry. Open the fridge, find the tomato or the milk, and learn food names along the way.
 - **Wash the Car** (Free) — Soap, scrub and rinse until the muddy car shines. Good for little fingers, and full of bubbles.
 - **All Aboard** (Free + Plus) — Help the animals find their seats, deliver parcels by colour and shape, and drive the train yourself.
-- **Brush with Pova** (Plus) — Up and down, side to side, rinse and smile. Brushing time gets easier when a puppy does it too.
-- **ABC Balloons** (Free) — Letters, numbers, colours and first words
+- **Brush with Pova** (Plus) — Up and down, side to side, rinse and smile. Brushing is more fun when a puppy does it too.
+- **ABC Balloons** (Free) — ABC, numbers, colours and first words
 - **Write on the Slate** (Plus) — Lines, shapes, 123 and ABC with a finger
 - **Counting Fruits** (Free) — Counting and early numbers
 - **Color Splash** (Free) — Naming and sorting colours
@@ -40,6 +39,12 @@ Kidpova is a learning-games app for children aged 2 to 5, made for families in I
 
 ### What ages is Kidpova for?
 Kidpova is for children aged 2 to 5. Every instruction is spoken, so children who can't read yet can play on their own, with you nearby. For two-year-olds, short sessions played together with a grown-up work best.
+
+### Which games suit a 2, 3, 4 or 5 year old?
+For 2 year olds, start with Animal Sounds, Baby Piano, Feed Pova and Wash the Car: big pictures and simple taps, best played together. For 3 year olds, add ABC Balloons, Color Splash, Counting Fruits and Hide and Seek. For 4 and 5 year olds, try writing on the slate, shapes and the train games. Every child is different, so let them pick.
+
+### Is Kidpova useful for playgroup, nursery, LKG and UKG children?
+Yes. Kidpova practises things children meet in those years: ABC, numbers and counting, colours, shapes, animals, early writing strokes and everyday words. It is practice through play at home, not a school syllabus.
 
 ### Who is Pova?
 Pova is Kidpova's mascot: a curious, gentle and playful baby puppy with a blue collar and a star tag. Pova speaks to children in English or Hinglish, celebrates effort as well as right answers, and never pressures a child to keep playing.
@@ -66,7 +71,7 @@ Yes. In ABC Balloons you can switch on only the topics you want, out of 12: lett
 Yes. Once Kidpova is installed, every game works without an internet connection. The app goes online only for purchases, coupons and a small list of which games are free, and there is no login or account.
 
 ### Which languages does Kidpova speak?
-Pova speaks English and Hinglish (a Hindi sentence with English names), and every instruction is voiced, so children don't need to read. A full Hindi version of this website is coming later.
+Pova speaks English and Hinglish (a Hindi sentence with English names), and every instruction is voiced, so children don't need to read.
 
 ### Where can I get Kidpova?
 Kidpova is on Google Play for Android phones and tablets. It is free to download.

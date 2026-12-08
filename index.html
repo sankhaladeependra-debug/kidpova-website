@@ -3,11 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kidpova — Learning Games for Kids in English &amp; Hinglish</title>
-<meta name="description" content="Kidpova: calm learning games for kids aged 2 to 5, in English and Hinglish. Cook, wash, drive the train and learn ABC with Pova the puppy. Works offline, no ads. Free to download on Google Play.">
+<title>Kidpova: Learning Games for Kids Aged 2 to 5 (Android)</title>
+<meta name="description" content="Fun learning games for toddlers and preschoolers aged 2 to 5: ABC, 123, colours and play with Pova the puppy. English + Hinglish, offline, no ads.">
 <link rel="canonical" href="https://kidpova.com/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0B8DE4">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -15,8 +18,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kidpova">
 <meta property="og:locale" content="en_IN">
-<meta property="og:title" content="Kidpova — Learning Games for Kids in English &amp; Hinglish">
-<meta property="og:description" content="Calm learning games for kids aged 2 to 5, with Pova the puppy. Works offline, no ads. Free to download on Google Play.">
+<meta property="og:title" content="Kidpova: Learning Games for Kids Aged 2 to 5 (Android)">
+<meta property="og:description" content="Fun learning games for toddlers and preschoolers aged 2 to 5: ABC, 123, colours and play with Pova the puppy. English + Hinglish, offline, no ads.">
 <meta property="og:url" content="https://kidpova.com/">
 <meta property="og:image" content="https://kidpova.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -24,7 +27,6 @@
 <meta property="og:image:alt" content="Pova the puppy lifts the roof of a little house with a train running round it. The words say: Play and Learn!">
 <meta name="twitter:card" content="summary_large_image">
 <!-- Structured data: generated from this page by tools/build-seo.js. Edit the page, then re-run it. -->
-<link rel="preload" as="image" type="image/webp" imagesrcset="/art/scene-world-720.webp 720w, /art/scene-world-1280.webp 1280w" imagesizes="(min-width: 900px) 620px, 100vw">
 <script type="application/ld+json" id="schema">
 {
  "@context": "https://schema.org",
@@ -33,7 +35,6 @@
    "@type": "Organization",
    "@id": "https://kidpova.com/#organization",
    "name": "Kidpova",
-   "alternateName": "Kidpova",
    "url": "https://kidpova.com/",
    "logo": {
     "@type": "ImageObject",
@@ -41,7 +42,7 @@
     "width": 512,
     "height": 512
    },
-   "description": "Kidpova makes calm, personalized learning games for children aged 2 to 5, with English and Hinglish voice.",
+   "description": "Kidpova makes learning games for children aged 2 to 5, with English and Hinglish voice.",
    "areaServed": "IN",
    "email": "kidpova1@gmail.com",
    "founder": {
@@ -65,7 +66,6 @@
    "@id": "https://kidpova.com/#website",
    "url": "https://kidpova.com/",
    "name": "Kidpova",
-   "alternateName": "Kidpova",
    "inLanguage": "en-IN",
    "publisher": {
     "@id": "https://kidpova.com/#organization"
@@ -75,8 +75,8 @@
    "@type": "WebPage",
    "@id": "https://kidpova.com/#webpage",
    "url": "https://kidpova.com/",
-   "name": "Kidpova — Learning Games for Kids in English & Hinglish",
-   "description": "Kidpova: calm learning games for kids aged 2 to 5, in English and Hinglish. Cook, wash, drive the train and learn ABC with Pova the puppy. Works offline, no ads. Free to download on Google Play.",
+   "name": "Kidpova: Learning Games for Kids Aged 2 to 5 (Android)",
+   "description": "Fun learning games for toddlers and preschoolers aged 2 to 5: ABC, 123, colours and play with Pova the puppy. English + Hinglish, offline, no ads.",
    "inLanguage": "en-IN",
    "isPartOf": {
     "@id": "https://kidpova.com/#website"
@@ -96,11 +96,18 @@
    "@type": "MobileApplication",
    "@id": "https://kidpova.com/#app",
    "name": "Kidpova",
-   "alternateName": "Kidpova: Learning Games for Kids",
+   "alternateName": "Kidpova: Kids Learning Games",
    "description": "Kidpova is a learning-games app for young children aged 2 to 5, made for families in India. A gentle, playful baby puppy called Pova guides each game in English or Hinglish. The games adjust to how your child plays, and when play time is over Pova suggests something simple to do away from the screen.",
    "url": "https://kidpova.com/",
    "image": "https://kidpova.com/logo-512.png",
-   "screenshot": "https://kidpova.com/og-image.jpg",
+   "screenshot": [
+    "https://kidpova.com/art/device-home.webp",
+    "https://kidpova.com/art/device-fridge.webp",
+    "https://kidpova.com/art/device-train.webp",
+    "https://kidpova.com/art/device-write.webp",
+    "https://kidpova.com/art/device-wash.webp",
+    "https://kidpova.com/art/device-brush.webp"
+   ],
    "operatingSystem": "Android",
    "applicationCategory": "EducationalApplication",
    "applicationSubCategory": "Learning games for young children",
@@ -129,8 +136,8 @@
     "Feed Pova: Pova is hungry. Open the fridge, find the tomato or the milk, and learn food names along the way.",
     "Wash the Car: Soap, scrub and rinse until the muddy car shines. Good for little fingers, and full of bubbles.",
     "All Aboard: Help the animals find their seats, deliver parcels by colour and shape, and drive the train yourself.",
-    "Brush with Pova: Up and down, side to side, rinse and smile. Brushing time gets easier when a puppy does it too.",
-    "ABC Balloons: Letters, numbers, colours and first words",
+    "Brush with Pova: Up and down, side to side, rinse and smile. Brushing is more fun when a puppy does it too.",
+    "ABC Balloons: ABC, numbers, colours and first words",
     "Write on the Slate: Lines, shapes, 123 and ABC with a finger",
     "Counting Fruits: Counting and early numbers",
     "Color Splash: Naming and sorting colours",
@@ -148,7 +155,8 @@
    "offers": {
     "@type": "Offer",
     "price": "0",
-    "priceCurrency": "INR"
+    "priceCurrency": "INR",
+    "category": "Free to download, optional subscription"
    },
    "installUrl": "https://play.google.com/store/apps/details?id=com.kidpova.app",
    "downloadUrl": "https://play.google.com/store/apps/details?id=com.kidpova.app"
@@ -175,6 +183,22 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Kidpova is for children aged 2 to 5. Every instruction is spoken, so children who can't read yet can play on their own, with you nearby. For two-year-olds, short sessions played together with a grown-up work best."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which games suit a 2, 3, 4 or 5 year old?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For 2 year olds, start with Animal Sounds, Baby Piano, Feed Pova and Wash the Car: big pictures and simple taps, best played together. For 3 year olds, add ABC Balloons, Color Splash, Counting Fruits and Hide and Seek. For 4 and 5 year olds, try writing on the slate, shapes and the train games. Every child is different, so let them pick."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Kidpova useful for playgroup, nursery, LKG and UKG children?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Kidpova practises things children meet in those years: ABC, numbers and counting, colours, shapes, animals, early writing strokes and everyday words. It is practice through play at home, not a school syllabus."
      }
     },
     {
@@ -246,7 +270,7 @@
      "name": "Which languages does Kidpova speak?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Pova speaks English and Hinglish (a Hindi sentence with English names), and every instruction is voiced, so children don't need to read. A full Hindi version of this website is coming later."
+      "text": "Pova speaks English and Hinglish (a Hindi sentence with English names), and every instruction is voiced, so children don't need to read."
      }
     },
     {
@@ -310,14 +334,14 @@
  ]
 }
 </script>
-<link rel="preload" href="/fonts/baloo2-v23-latin-ext-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/mukta-v17-latin-ext-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/baloo2-v23-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/mukta-v17-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts.css">
 <link rel="stylesheet" href="/assets/tokens.css?v=0.4">
 <link rel="stylesheet" href="/css/site.css?v=0.4">
 <script src="/js/main.js?v=0.4" defer></script>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
@@ -327,11 +351,18 @@
       <a href="#games">Games</a>
       <a href="#plus">Kidpova Plus</a>
       <a href="#parents">For parents</a>
-      <a href="#safety">Safety</a>
       <a href="#faq">FAQ</a>
-      <span class="lang-soon"><span lang="hi">हिन्दी</span> — coming soon</span>
     </nav>
     <a class="btn btn--small" href="https://play.google.com/store/apps/details?id=com.kidpova.app">Get the app</a>
+    <details class="menu">
+      <summary><span class="visually-hidden">Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></summary>
+      <nav aria-label="Menu">
+      <a href="#games">Games</a>
+      <a href="#plus">Kidpova Plus</a>
+      <a href="#parents">For parents</a>
+      <a href="#faq">FAQ</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -341,25 +372,28 @@
 <section class="hero" aria-labelledby="hero-title">
   <div class="wrap">
     <div>
-      <p class="tagline">Little paws, big steps · <span lang="hi">नन्हे कदम, बड़ी सीख</span></p>
-      <h1 id="hero-title">Play and learn with Pova</h1>
-      <p class="lead">Calm learning games for children aged 2 to 5. Pova, a playful baby puppy, plays along in English and Hinglish: at home, at the station, at the car wash and more.</p>
+      <p class="tagline">Little paws, big steps <span lang="hi">नन्हे कदम, बड़ी सीख</span></p>
+      <h1 id="hero-title">Fun learning games for kids aged 2 to 5</h1>
+      <p class="lead">Feed Pova, wash the car, drive the train, trace ABC. Pova the puppy makes early learning feel like play for toddlers and preschoolers, in English and Hinglish.</p>
       <p><a class="btn btn--play" href="https://play.google.com/store/apps/details?id=com.kidpova.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.2v15.6c0 .8.9 1.3 1.6.8l12-7.8c.6-.4.6-1.3 0-1.7l-12-7.7C7.900 3 7 3.400 7 4.200Z" fill="currentColor"/></svg>Get it on Google Play</a></p>
-      <p class="muted small">Free to download · No ads, ever · Works offline</p>
+      <ul class="trust" id="safety">
+        <li>No ads, ever</li><li>Works offline</li><li>Child lock</li><li>No login</li>
+      </ul>
     </div>
-    <div class="hero-art"><img src="/art/scene-world-720.webp" srcset="/art/scene-world-720.webp 720w, /art/scene-world-1280.webp 1280w" sizes="(min-width: 900px) 620px, 100vw" width="1280" height="720" alt="Pova the baby puppy lifts the roof of a little house to show the rooms inside, with a train running round it" fetchpriority="high"></div>
+    <div class="hero-art"><img src="/art/scene-world-720.webp" srcset="/art/scene-world-720.webp 720w, /art/scene-world-1280.webp 1280w" sizes="(min-width: 1120px) 630px, (min-width: 700px) 54vw, calc(100vw - 40px)" width="1280" height="720" alt="Pova the baby puppy lifts the roof of a little house to show the rooms inside, with a train running round it" fetchpriority="high"></div>
   </div>
 </section>
 
 <!-- Peek inside: the six device banners, side by side -->
-<section class="peek" aria-label="Pictures of the games">
+<section class="peek" aria-labelledby="peek-title">
+  <div class="wrap peek-head"><h2 id="peek-title">Peek inside</h2><div class="peek-nav" hidden><button type="button" aria-label="Earlier pictures">‹</button><button type="button" aria-label="More pictures">›</button></div></div>
   <ul class="peek-row" tabindex="0">
-    <li><img src="/art/device-home.webp" width="960" height="540" alt="Our home world: tap a room to play" loading="lazy" decoding="async"></li>
-    <li><img src="/art/device-fridge.webp" width="960" height="540" alt="Feed Pova from the fridge" loading="lazy" decoding="async"></li>
-    <li><img src="/art/device-train.webp" width="960" height="540" alt="Drive the train" loading="lazy" decoding="async"></li>
-    <li><img src="/art/device-write.webp" width="960" height="540" alt="Trace and learn on the slate" loading="lazy" decoding="async"></li>
-    <li><img src="/art/device-wash.webp" width="960" height="540" alt="Wash the car" loading="lazy" decoding="async"></li>
-    <li><img src="/art/device-brush.webp" width="960" height="540" alt="Brush with Pova" loading="lazy" decoding="async"></li>
+    <li><img src="/art/device-home.webp" width="960" height="540" alt="Kidpova on a phone: tap a room in the house to start a game" loading="lazy" decoding="async"></li>
+    <li><img src="/art/device-fridge.webp" width="960" height="540" alt="A child taps a cauliflower in the fridge to feed Pova" loading="lazy" decoding="async"></li>
+    <li><img src="/art/device-train.webp" width="960" height="540" alt="Pressing the green button to drive the train on a tablet" loading="lazy" decoding="async"></li>
+    <li><img src="/art/device-write.webp" width="960" height="540" alt="Tracing a line on the slate with a finger to move the bus" loading="lazy" decoding="async"></li>
+    <li><img src="/art/device-wash.webp" width="960" height="540" alt="Washing the muddy red car with Pova" loading="lazy" decoding="async"></li>
+    <li><img src="/art/device-brush.webp" width="960" height="540" alt="Brushing Pova's teeth" loading="lazy" decoding="async"></li>
   </ul>
 </section>
 
@@ -388,48 +422,48 @@
       <li class="game scene">
         <img src="/art/scene-bathroom-720.webp" srcset="/art/scene-bathroom-720.webp 720w, /art/scene-bathroom-1280.webp 1280w" sizes="(min-width: 640px) 540px, 100vw" width="1280" height="720" alt="Pova holds a giant toothbrush, with toothpaste foam all around" loading="lazy" decoding="async">
         <div><h3>Brush with Pova <span class="tag tag--plus">Plus</span></h3>
-        <p class="skill">Up and down, side to side, rinse and smile. Brushing time gets easier when a puppy does it too.</p></div>
+        <p class="skill">Up and down, side to side, rinse and smile. Brushing is more fun when a puppy does it too.</p></div>
       </li>
     </ul>
-    <h3 class="more">Learning favourites</h3>
+    <h3 class="more">ABC, 123 and more</h3>
     <ul class="tiles">
       <li class="game tile">
-        <img src="/games/balloons.webp" width="240" height="240" alt="" loading="lazy" decoding="async">
+        <img src="/games/balloons.webp" width="240" height="240" alt="ABC Balloons game" loading="lazy" decoding="async">
         <div><h3>ABC Balloons <span class="tag">Free</span></h3>
-        <p class="skill">Letters, numbers, colours and first words</p></div>
+        <p class="skill">ABC, numbers, colours and first words</p></div>
       </li>
       <li class="game tile">
-        <img src="/games/likho_abc.webp" width="240" height="240" alt="" loading="lazy" decoding="async">
+        <img src="/games/likho_abc.webp" width="240" height="240" alt="Write on the Slate game" loading="lazy" decoding="async">
         <div><h3>Write on the Slate <span class="tag tag--plus">Plus</span></h3>
         <p class="skill">Lines, shapes, 123 and ABC with a finger</p></div>
       </li>
       <li class="game tile">
-        <img src="/games/counting_fruits.webp" width="240" height="240" alt="" loading="lazy" decoding="async">
+        <img src="/games/counting_fruits.webp" width="240" height="240" alt="Counting Fruits game" loading="lazy" decoding="async">
         <div><h3>Counting Fruits <span class="tag">Free</span></h3>
         <p class="skill">Counting and early numbers</p></div>
       </li>
       <li class="game tile">
-        <img src="/games/color_splash.webp" width="240" height="240" alt="" loading="lazy" decoding="async">
+        <img src="/games/color_splash.webp" width="240" height="240" alt="Color Splash game" loading="lazy" decoding="async">
         <div><h3>Color Splash <span class="tag">Free</span></h3>
         <p class="skill">Naming and sorting colours</p></div>
       </li>
       <li class="game tile">
-        <img src="/games/animal_sounds.webp" width="240" height="240" alt="" loading="lazy" decoding="async">
+        <img src="/games/animal_sounds.webp" width="240" height="240" alt="Animal Sounds game" loading="lazy" decoding="async">
         <div><h3>Animal Sounds <span class="tag">Free</span></h3>
         <p class="skill">Animal names and the sounds they make</p></div>
       </li>
       <li class="game tile">
-        <img src="/games/lr_hide.webp" width="240" height="240" alt="" loading="lazy" decoding="async">
+        <img src="/games/lr_hide.webp" width="240" height="240" alt="Hide and Seek game" loading="lazy" decoding="async">
         <div><h3>Hide and Seek <span class="tag">Free</span></h3>
         <p class="skill">Behind, under, inside: first place words</p></div>
       </li>
       <li class="game tile">
-        <img src="/games/magic_drawing.webp" width="240" height="240" alt="" loading="lazy" decoding="async">
+        <img src="/games/magic_drawing.webp" width="240" height="240" alt="Magic Drawing game" loading="lazy" decoding="async">
         <div><h3>Magic Drawing <span class="tag">Free</span></h3>
         <p class="skill">Free drawing and finger control</p></div>
       </li>
       <li class="game tile">
-        <img src="/games/baby_piano.webp" width="240" height="240" alt="" loading="lazy" decoding="async">
+        <img src="/games/baby_piano.webp" width="240" height="240" alt="Baby Piano game" loading="lazy" decoding="async">
         <div><h3>Baby Piano <span class="tag">Free</span></h3>
         <p class="skill">Listening, rhythm and a first song</p></div>
       </li>
@@ -449,77 +483,19 @@
   </div>
 </section>
 
-<!-- For parents: each card is a real parent worry, what the app does, and what the parent gets. Facts match the app (ABC Balloons settings, play time, progress page). -->
+<!-- For parents: a real parent worry and what the app does about it. Facts match the app. -->
 <section class="section" id="parents" aria-labelledby="parents-title">
   <div class="wrap">
     <p class="eyebrow">For parents</p>
-    <h2 id="parents-title">Built around what parents worry about</h2>
-    <p class="lead">Most kids' apps are made to keep children tapping. Kidpova is made to put you in charge: how long your child plays, what they practise, and what they are really learning.</p>
+    <h2 id="parents-title">Screen time you can feel good about</h2>
     <ul class="usps">
-      <li class="usp">
-        <p class="worry">“Bas paanch minute aur…” Taking the phone away turns into a fight.</p>
-        <h3>The app ends play, so you don't have to</h3>
-        <p>Choose a play time from 5 to 60 minutes. Pova gives a one-minute warning, gets sleepy, says goodbye, and the app closes itself. Games stay closed for a rest time you pick (5 to 60 minutes). There is no “one more round” button.</p>
-        <p class="gain"><b>For you:</b> fewer tantrums, and you are not the bad guy.</p>
-      </li>
-      <li class="usp">
-        <p class="worry">“Apps teach what they want, not what my child needs.”</p>
-        <h3>You choose what your child learns</h3>
-        <p>In ABC Balloons, switch on only the topics you want, out of 12: letters, numbers, colours, shapes, animals, fruits, food, vehicles, body parts, clothes, things at home and everyday objects. Focus on letters before school, or keep it to animals and colours for a little one. Food stays vegetarian unless you turn on egg and chicken.</p>
-        <p class="gain"><b>For you:</b> practice that matches your goals and your family's values.</p>
-      </li>
-      <li class="usp usp--wide">
-        <div>
-          <p class="worry">“Is my child learning, or just tapping?”</p>
-          <h3>See what your child really knows</h3>
-          <p>The progress page for grown-ups shows each topic: what your child knows well, what is getting there, what they are still practising, and what they mix up, like b and d. Something counts as “knows well” only after your child finds it on the first try, again and again, on more than one day, so lucky guesses don't count. You also see what they found today and what was new.</p>
-          <p class="gain"><b>For you:</b> you know where your child stands without quizzing them, and what to practise together at home.</p>
-        </div>
-        <figure class="report" aria-label="Example of the progress page">
-          <figcaption>Example · Letters · Level 3</figcaption>
-          <dl>
-            <div><dt>Knows well</dt><dd>A B C M S</dd></div>
-            <div><dt>Getting there</dt><dd>D E P</dd></div>
-            <div><dt>Practising</dt><dd>W Q</dd></div>
-            <div><dt>Mixes up</dt><dd>b → d, 3 times</dd></div>
-          </dl>
-          <p>Today: 24 finds · new: P, Q</p>
-        </figure>
-      </li>
-      <li class="usp">
-        <p class="worry">“Too hard and they give up. Too easy and they get bored.”</p>
-        <h3>Right for their age from the first tap</h3>
-        <p>Pick your child's age and ABC Balloons sets itself up. At 2: two big, slow balloons that wait in the air, extra hints and six-minute sessions. At 5: more balloons, quicker rounds and a small mission each day. If the age you set seems too hard, the game quietly plays a step younger. After that, levels move with how your child plays, not their age.</p>
-        <p class="gain"><b>For you:</b> no frustration, no boredom, and nothing to set up.</p>
-      </li>
-      <li class="usp">
-        <p class="worry">“Stickers and streaks get kids hooked.”</p>
-        <h3>Rewards only if you want them</h3>
-        <p>Stickers, medals and gifts are off until a grown-up turns them on. No streaks, no ads, no pop-ups. Settings sit behind a parental gate, so only you can change them.</p>
-        <p class="gain"><b>For you:</b> your child plays to learn, not to collect.</p>
-      </li>
-      <li class="usp usp--full">
-        <p class="worry">“One phone, two children.”</p>
-        <h3>A profile for each child</h3>
-        <p>Up to 6 children, each with their own animal face, age, levels and progress. No login, no account: it all stays on your phone.</p>
-        <p class="gain"><b>For you:</b> siblings share the phone, not their progress.</p>
-      </li>
+      <li class="usp"><p class="worry">“Bas paanch minute aur…”</p><h3>The app ends play, so you don't have to</h3><p>Set a play time from 5 to 60 minutes. Pova gives a one-minute warning, says goodbye, and the app closes itself for a rest time you pick.</p></li>
+      <li class="usp"><p class="worry">“Is my child learning, or just tapping?”</p><h3>See what your child really knows</h3><p>The progress page shows what your child knows well, what they are practising, and what they mix up, like b and d. Lucky guesses don't count.</p></li>
+      <li class="usp"><p class="worry">“Too hard and they give up, too easy and they get bored.”</p><h3>Right for their age, then their pace</h3><p>Pick an age and ABC Balloons sets itself up. Levels then move with your child: a step up when it's easy, quietly easier when it's hard. No “fail” screens.</p></li>
+      <li class="usp"><p class="worry">“Apps teach what they want.”</p><h3>You choose the topics</h3><p>In ABC Balloons, switch on only what you want: letters, numbers, colours, animals, body parts and more. Food stays vegetarian unless you say otherwise.</p></li>
+      <li class="usp"><p class="worry">“They end up in YouTube or my calls.”</p><h3>Little hands stay in the game</h3><p>Child lock keeps them inside Kidpova, and settings sit behind a parental gate. No streaks, and rewards stay off unless you turn them on.</p></li>
+      <li class="usp"><p class="worry">“One phone, two children.”</p><h3>A profile for each child</h3><p>Up to 6 children, each with their own animal face, age and progress. No login: it all stays on your phone.</p></li>
     </ul>
-  </div>
-</section>
-
-<!-- 2. How it adapts -->
-<section class="section section--tint" id="how" aria-labelledby="how-title">
-  <div class="wrap">
-    <p class="eyebrow">Personalized difficulty</p>
-    <h2 id="how-title">Games that meet your child where they are</h2>
-    <p class="lead">No levels to grind, no pressure and no “fail” screens. The games quietly get easier or harder based on how your child plays.</p>
-    <ol class="steps">
-      <li class="step"><h3>Your child plays</h3><p>Short, calm games with Pova's voice guiding each step.</p></li>
-      <li class="step"><h3>The app notices</h3><p>What your child gets right the first time, and where they slip.</p></li>
-      <li class="step"><h3>The next round adjusts</h3><p>A step harder when it's easy, quietly easier when it's hard, so play stays just right.</p></li>
-    </ol>
-    <p>What needs practice comes back more often, and what your child already knows returns a few days later so it sticks. If two things get mixed up, like M and W, Kidpova practises them side by side. All of this happens on the phone, and you can see your child's progress in settings, behind a parental gate.</p>
   </div>
 </section>
 
@@ -532,13 +508,11 @@
     <div>
       <p class="bubble">Namaste! <span lang="hi">नमस्ते!</span></p>
       <h2 id="pova-title">Meet Pova</h2>
-      <p>Pova is a honey-golden baby puppy with a blue collar and a little star tag. Curious, gentle and patient, Pova plays alongside your child, notices their effort and celebrates trying, not just right answers. When a child makes a mistake, Pova says something like “That one is blue. Let's look again.”</p>
-      <p><b>What Pova never does:</b></p>
+      <p>Pova is a honey-golden baby puppy with a blue collar and a little star tag. Curious, gentle and patient, Pova plays alongside your child, notices their effort and celebrates trying, not just right answers.</p>
       <ul class="never">
-        <li>Never looks sad or guilty when your child stops playing.</li>
-        <li>Never pressures with streaks or “just one more” prompts.</li>
-        <li>Never pretends to be a person.</li>
-        <li>Never hides behind rewards your child has to unlock.</li>
+        <li>Never looks sad when your child stops playing.</li>
+        <li>Never says “just one more”.</li>
+        <li>Never asks your child to buy anything.</li>
       </ul>
     </div>
   </div>
@@ -560,21 +534,6 @@
     <div class="art">
       <div class="pova"><img src="/art/pova-cheer.webp" width="640" height="640" alt="Pova the baby puppy cheering" loading="lazy" decoding="async"></div>
     </div>
-  </div>
-</section>
-
-<!-- 6. Safety -->
-<section class="section section--tint" id="safety" aria-labelledby="safety-title">
-  <div class="wrap">
-    <p class="eyebrow">Safety built in</p>
-    <h2 id="safety-title">Made for little hands</h2>
-    <ul class="features">
-      <li class="feature"><div class="ic"><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="6" y="12" width="16" height="12" rx="3" fill="#0A66B8"/><path d="M9.5 12V9a4.5 4.5 0 0 1 9 0v3" stroke="#0A66B8" stroke-width="2.4" fill="none"/><circle cx="14" cy="18" r="2" fill="#FFFFFF"/></svg></div><h3>Child lock</h3><p>Little hands can't accidentally leave the app or open other things.</p></li>
-      <li class="feature"><div class="ic"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="15" r="9" stroke="#0A66B8" stroke-width="2.4" fill="none"/><path d="M14 10v5l3 2M11 3.5h6" stroke="#0A66B8" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg></div><h3>Gentle auto close</h3><p>Set a time limit. When it's up, the session ends calmly with a goodbye from Pova.</p></li>
-      <li class="feature"><div class="ic"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M4 11a14 14 0 0 1 20 0M7.5 14.5a9 9 0 0 1 13 0M11 18a4 4 0 0 1 6 0" stroke="#0A66B8" stroke-width="2.4" stroke-linecap="round" fill="none"/><circle cx="14" cy="22" r="1.8" fill="#0A66B8"/><path d="M5 4l18 20" stroke="#0A66B8" stroke-width="2.4" stroke-linecap="round"/></svg></div><h3>Works offline</h3><p>Once installed, the games play without internet. Good for travel and patchy networks.</p></li>
-      <li class="feature"><div class="ic"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10" stroke="#0A66B8" stroke-width="2.4" fill="none"/><path d="M7 7l14 14" stroke="#0A66B8" stroke-width="2.4" stroke-linecap="round"/></svg></div><h3>No ads</h3><p>No ads in the games, ever. Nothing pops up in the middle of play.</p></li>
-      <li class="feature"><div class="ic"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3.5 5.5 7v6.5c0 5.2 3.6 9.3 8.5 11 4.9-1.7 8.5-5.8 8.5-11V7Z" stroke="#0A66B8" stroke-width="2.4" stroke-linejoin="round" fill="none"/><path d="m10 14 3 3 5.5-6" stroke="#0A66B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div><h3>Private by design</h3><p>No login, no account, no tracking. Your child's data never leaves the phone; the app goes online only for purchases, coupons and the list of free games.</p></li>
-    </ul>
   </div>
 </section>
 
@@ -611,7 +570,7 @@
 </section>
 
 <!-- At a glance: plain facts that search engines and AI assistants can quote. Keep in sync with tools/build-seo.js FACTS. -->
-<section class="section section--sky" id="about" aria-labelledby="about-title">
+<section class="section section--tint" id="about" aria-labelledby="about-title">
   <div class="wrap">
     <h2 id="about-title">Kidpova at a glance</h2>
     <p class="lead"><b>Kidpova</b> is a learning-games app for young children aged 2 to 5, made for families in India. A gentle, playful baby puppy called Pova guides each game in English or Hinglish. The games adjust to how your child plays, and when play time is over Pova suggests something simple to do away from the screen.</p>
@@ -619,12 +578,11 @@
       <div><dt>Ages</dt><dd>2 to 5 years</dd></div>
       <div><dt>Platform</dt><dd>Android phones and tablets, on <a href="https://play.google.com/store/apps/details?id=com.kidpova.app">Google Play</a></dd></div>
       <div><dt>Voice</dt><dd>English and Hinglish (a Hindi sentence with English names)</dd></div>
-      <div><dt>Games</dt><dd>Kitchen, bathroom, bedroom, living room, train and car wash play, plus ABC, writing, counting, colours, music and drawing. New games keep coming</dd></div>
-      <div><dt>Smart learning</dt><dd>Adapts to each child: harder when it's easy, quietly easier when it's hard, no fail screens</dd></div>
+      <div><dt>Games</dt><dd>Play at home, the train station and the car wash, plus ABC, writing, counting, colours, music and drawing. New games keep coming</dd></div>
+      <div><dt>Smart learning</dt><dd>Harder when it's easy, quietly easier when it's hard, no fail screens</dd></div>
       <div><dt>Works offline</dt><dd>Yes, every game. Internet is used only for purchases, coupons and the list of free games</dd></div>
       <div><dt>Privacy</dt><dd>No login, no account, no tracking. Your child's progress stays on the phone</dd></div>
-      <div><dt>For parents</dt><dd>Play time limit (5 to 60 minutes) after which the app closes itself, rest time, choice of 12 topics, progress page (knows well, practising, mix-ups), rewards off until you turn them on, up to 6 child profiles, child lock, all behind a parental gate</dd></div>
-      <div><dt>Mascot</dt><dd>Pova, a gentle, playful baby puppy with a blue collar and a star tag</dd></div>
+      <div><dt>For parents</dt><dd>Play time limit, rest time, topic choice, progress page, child profiles and child lock, behind a parental gate</dd></div>
       <div><dt>Price</dt><dd>Free to download, with free games. Kidpova Plus subscription opens every game. No ads, ever</dd></div>
     </dl>
   </div>
@@ -637,6 +595,8 @@
     <div class="faq">
       <details><summary>What is Kidpova?</summary><div><p>Kidpova is a learning-games app for children aged 2 to 5, made for families in India. Pova, a gentle, playful baby puppy, guides short games in English or Hinglish. The games adjust to how your child plays. Kidpova is free to download on Google Play for Android.</p></div></details>
       <details><summary>What ages is Kidpova for?</summary><div><p>Kidpova is for children aged 2 to 5. Every instruction is spoken, so children who can't read yet can play on their own, with you nearby. For two-year-olds, short sessions played together with a grown-up work best.</p></div></details>
+      <details><summary>Which games suit a 2, 3, 4 or 5 year old?</summary><div><p>For 2 year olds, start with Animal Sounds, Baby Piano, Feed Pova and Wash the Car: big pictures and simple taps, best played together. For 3 year olds, add ABC Balloons, Color Splash, Counting Fruits and Hide and Seek. For 4 and 5 year olds, try writing on the slate, shapes and the train games. Every child is different, so let them pick.</p></div></details>
+      <details><summary>Is Kidpova useful for playgroup, nursery, LKG and UKG children?</summary><div><p>Yes. Kidpova practises things children meet in those years: ABC, numbers and counting, colours, shapes, animals, early writing strokes and everyday words. It is practice through play at home, not a school syllabus.</p></div></details>
       <details><summary>Who is Pova?</summary><div><p>Pova is Kidpova's mascot: a curious, gentle and playful baby puppy with a blue collar and a star tag. Pova speaks to children in English or Hinglish, celebrates effort as well as right answers, and never pressures a child to keep playing.</p></div></details>
       <details><summary>Which games are in Kidpova?</summary><div><p>Children play around Pova's world: feeding Pova from the fridge, bath and brushing, dressing up, hide and seek, an animal train and a car wash. Learning games cover ABC, early writing, counting, shapes, colours, animal sounds, music and drawing. Some are free and some need Kidpova Plus, and new games keep coming.</p></div></details>
       <details><summary>How does Kidpova adapt to my child?</summary><div><p>Kidpova has a smart learning engine that runs entirely on the phone. It notes what your child gets right the first time and where they slip. When something is easy, the level goes up gently; when it's hard, it quietly gets easier, and there are no “fail” screens. If your child gets stuck, Pova shows them what to do. What needs practice comes back more often, what your child knows is repeated a few days later, and look-alike pairs such as M and W get extra practice. Parents can see progress in settings, behind a parental gate.</p></div></details>
@@ -645,7 +605,7 @@
       <details><summary>Can I see what my child is learning in Kidpova?</summary><div><p>Yes. The progress page for grown-ups, behind the parental gate, shows each topic's level, what your child knows well, what is getting there, what they are still practising, and which things they mix up, such as b and d. It also shows what they found today and what was new. It all stays on your phone.</p></div></details>
       <details><summary>Can I choose what my child learns in Kidpova?</summary><div><p>Yes. In ABC Balloons you can switch on only the topics you want, out of 12: letters, numbers, colours, shapes, animals, fruits, food, vehicles, body parts, clothes, things at home and everyday objects. Food stays vegetarian unless you turn on egg and chicken. Stickers and other rewards are off until you turn them on.</p></div></details>
       <details><summary>Does Kidpova work offline?</summary><div><p>Yes. Once Kidpova is installed, every game works without an internet connection. The app goes online only for purchases, coupons and a small list of which games are free, and there is no login or account.</p></div></details>
-      <details><summary>Which languages does Kidpova speak?</summary><div><p>Pova speaks English and Hinglish (a Hindi sentence with English names), and every instruction is voiced, so children don't need to read. A full Hindi version of this website is coming later.</p></div></details>
+      <details><summary>Which languages does Kidpova speak?</summary><div><p>Pova speaks English and Hinglish (a Hindi sentence with English names), and every instruction is voiced, so children don't need to read.</p></div></details>
       <details><summary>Where can I get Kidpova?</summary><div><p>Kidpova is on <a href="https://play.google.com/store/apps/details?id=com.kidpova.app">Google Play</a> for Android phones and tablets. It is free to download.</p></div></details>
       <details><summary>Is Kidpova available on iPhone?</summary><div><p>Not yet. Kidpova is on Android first. We haven't announced other platforms yet.</p></div></details>
       <details><summary>How is Kidpova different from other learning apps?</summary><div><p>Kidpova is designed to be calm: one thing moves at a time, there are no ads or streaks, and when the play time you set is over, Pova sends your child off to play in the real world, with an idea that uses things already at home. Parents stay in charge: you set the play time and the app closes itself, you choose the topics, you see what your child knows and mixes up, and rewards stay off unless you turn them on. Games start at your child's age. Pova speaks English and Hinglish.</p></div></details>
@@ -672,8 +632,8 @@
     <a class="wm" href="/"><span aria-hidden="true">k<span class="i">ı</span>dpova</span><span class="visually-hidden">Kidpova home</span></a>
     <div class="row">
       <a href="/privacy.html">Privacy policy</a>
+      <a href="https://play.google.com/store/apps/details?id=com.kidpova.app">Google Play</a>
       <a href="mailto:kidpova1@gmail.com">kidpova1@gmail.com</a>
-      <span class="lang-soon"><span lang="hi">हिन्दी</span> — coming soon</span>
       <span>© 2026 Kidpova</span>
     </div>
   </div>

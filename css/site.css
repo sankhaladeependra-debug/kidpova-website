@@ -56,12 +56,10 @@ a:hover { color: var(--ink); }
 .btn[disabled] { opacity: .7; cursor: progress; }
 
 /* Hero */
-.hero { padding: 36px 0 56px; overflow: hidden; }
+.hero { padding: 20px 0 32px; overflow: hidden; }
 .hero .wrap { display: grid; gap: 28px; }
-.hero-art { position: relative; width: min(210px, 56vw); margin: 0 auto; order: -1; }
-.hero-art::before { content: ""; position: absolute; inset: 8% 4% 4%; border-radius: 50%; background: var(--blue-100); }
-.pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: var(--radius-pill); background: var(--blue-100); color: var(--ink); font-family: var(--font-display); font-weight: 700; font-size: .95rem; margin-bottom: 14px; }
-.pill svg { width: 18px; height: 18px; }
+.hero-art { order: -1; }
+.hero-art img { width: 100%; height: auto; border-radius: var(--radius-lg); box-shadow: 0 12px 32px rgba(16, 40, 74, .16); }
 .hero .lead { margin-bottom: 1.4em; }
 .tagline { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; color: var(--blue-700); margin: -.2em 0 .6em; }
 .tagline [lang="hi"] { font-family: var(--font-body); }
@@ -69,38 +67,7 @@ a:hover { color: var(--ink); }
 /* Pova art: exported from the app's character engine (site/pova/, tools/build-pova-assets.py), never redrawn.
    Square images with width/height set, so space is reserved and nothing shifts. */
 .pova { position: relative; display: block; width: 100%; }
-.pova img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; }
-
-/* Notify form */
-.notify { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 20px; max-width: 520px; box-shadow: 0 8px 24px rgba(16, 40, 74, .06); }
-.notify h2 { font-size: 1.35rem; margin-bottom: .2em; }
-.notify > p { margin-bottom: 14px; }
-.field { margin-bottom: 14px; }
-.field label, .field legend { display: block; font-weight: 700; margin-bottom: 6px; }
-.field .opt { font-weight: 400; color: var(--slate); }
-input[type="email"] {
-  width: 100%; min-height: 48px; padding: 10px 14px; font: inherit; color: var(--ink);
-  background: var(--cloud); border: 2px solid var(--line); border-radius: var(--radius-sm);
-}
-input[type="email"]:focus { border-color: var(--blue-500); outline: none; box-shadow: 0 0 0 3px var(--blue-50); }
-input[aria-invalid="true"] { border-color: var(--berry); }
-fieldset { border: 0; padding: 0; margin: 0; }
-.chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.chip { position: relative; }
-.chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
-.chip span { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 16px; border: 2px solid var(--line); border-radius: var(--radius-pill); background: var(--cloud); font-weight: 500; }
-.chip input:checked + span { border-color: var(--blue-700); background: var(--blue-50); font-weight: 700; }
-.chip input:focus-visible + span { outline: 3px solid var(--blue-500); outline-offset: 2px; }
-.check { display: flex; gap: 10px; align-items: flex-start; font-weight: 500; }
-.check input { width: 22px; height: 22px; margin: 3px 0 0; flex: none; accent-color: var(--blue-700); }
-.consent { font-size: .88rem; color: var(--slate); margin: 4px 0 14px; }
-.hp { position: absolute; left: -5000px; width: 1px; height: 1px; overflow: hidden; }
-.error { color: var(--ink); font-size: .9rem; font-weight: 700; margin-top: 6px; padding-left: 10px; border-left: 4px solid var(--berry); }
-.error:empty { display: none; }
-.form-status { margin-top: 12px; border-radius: var(--radius-md); }
-.form-status:not(:empty) { padding: 14px 16px; background: var(--blue-50); }
-.form-status.is-error { background: var(--white); border: 2px solid var(--berry); }
-.form-status strong { font-family: var(--font-display); font-size: 1.1rem; display: block; }
+.pova img { mix-blend-mode: multiply; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; }
 
 /* At a glance */
 .glance { padding-top: 8px; }
@@ -115,16 +82,36 @@ fieldset { border: 0; padding: 0; margin: 0; }
 .step::before { counter-increment: step; content: counter(step); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--blue-700); color: var(--white); font-family: var(--font-display); font-weight: 800; margin-bottom: 10px; }
 .step p { margin: 0; color: var(--slate); }
 
+/* Peek inside: a row to swipe */
+.peek { padding: 8px 0 24px; }
+.peek-row { list-style: none; margin: 0; padding: 8px max(20px, calc((100vw - 1080px) / 2)) 16px; display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x proximity; }
+.peek-row li { flex: none; width: min(80vw, 440px); scroll-snap-align: center; }
+.peek-row img { width: 100%; height: auto; border-radius: var(--radius-lg); }
+
 /* Games */
-.games { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 16px; }
-.game { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 18px; display: grid; grid-template-columns: 64px 1fr; gap: 4px 16px; align-content: start; }
-.game .glyph { grid-row: span 2; width: 64px; height: 64px; border-radius: var(--radius-md); background: var(--accent); display: grid; place-items: center; }
-.game .glyph svg { width: 42px; height: 42px; }
-.game h3 { margin: 4px 0 0; }
-.game .skill { margin: 0; color: var(--slate); font-size: .95rem; }
-.game .life { grid-column: 1 / -1; margin: 12px 0 0; padding: 10px 12px; border-radius: var(--radius-sm); background: var(--cloud); font-size: .95rem; }
-.game .life b { font-family: var(--font-display); color: var(--blue-700); }
+.scenes, .tiles { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 20px; }
+.scene { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; }
+.scene img { width: 100%; height: auto; }
+.scene > div { padding: 18px 20px 20px; }
+.scene h3 { font-size: 1.45rem; margin-bottom: .25em; }
+.game .skill { margin: 0; color: var(--slate); }
+.more { margin: 44px 0 0; font-size: 1.45rem; }
+.tiles { grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 16px; }
+.tile img { width: 100%; height: auto; border-radius: var(--radius-lg); }
+.tile > div { padding: 8px 4px 0; }
+.tile h3 { font-size: 1.08rem; margin: 0 0 2px; }
+.tile .tag { margin-left: 0; }
+.tile .skill { font-size: .92rem; line-height: 1.4; }
+
+/* Plus */
+.plans { display: grid; gap: 16px; margin-top: 24px; }
+.plan { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 22px; }
+.plan--plus { border: 2px solid var(--blue-500); }
+.plan .never { margin-top: 8px; }
+.btn--play svg { width: 22px; height: 22px; }
 .tag { display: inline-block; margin-left: 6px; padding: 1px 10px; border-radius: var(--radius-pill); background: var(--blue-100); font-family: var(--font-body); font-size: .75rem; font-weight: 700; vertical-align: middle; }
+
+.tag--plus { background: var(--star); color: var(--ink); }
 
 /* Meet Pova */
 .split { display: grid; gap: 28px; align-items: center; }
@@ -189,16 +176,15 @@ fieldset { border: 0; padding: 0; margin: 0; }
   .steps { grid-template-columns: repeat(3, 1fr); }
   .features { grid-template-columns: repeat(2, 1fr); }
   .feature:last-child:nth-child(odd) { grid-column: 1 / -1; }
-  .games, .life-cards { grid-template-columns: repeat(2, 1fr); }
-  .notify { padding: 26px; }
+  .scenes, .plans, .life-cards { grid-template-columns: repeat(2, 1fr); }
+  .tiles { grid-template-columns: repeat(4, 1fr); gap: 20px; }
 }
 @media (min-width: 900px) {
   .section { padding: 88px 0; }
   .nav { display: flex; }
-  .hero { padding: 64px 0 88px; }
-  .hero .wrap { grid-template-columns: 1.15fr .85fr; align-items: center; gap: 48px; }
-  .hero-art { order: 0; width: 100%; max-width: 400px; }
-  .games { grid-template-columns: repeat(3, 1fr); }
+  .hero { padding: 64px 0 72px; }
+  .hero-art { order: 0; }
+  .hero .wrap { grid-template-columns: .8fr 1.2fr; align-items: center; gap: 48px; }
   /* 5 cards: 3 on the first row, 2 wider ones below */
   .features { grid-template-columns: repeat(6, 1fr); }
   .feature { grid-column: span 2; }

@@ -216,3 +216,22 @@ body.home [lang="hi"] { font-family: "Noto Sans Devanagari", "Nirmala UI", "Kohi
 }
 @media (min-width: 700px) and (max-width: 999px) { .hero h1 { font-size: 2.2rem; } .hero { padding-top: 32px; } }
 @media (max-width: 639px) { .facts > div { font-size: .98rem; line-height: 1.45; padding: 8px 0; } .life-cards { gap: 10px; } }
+
+/* Content pages (train games, good habits, guides) */
+.crumbs { font-size: .92rem; color: var(--slate); margin-bottom: 18px; }
+.crumbs a { color: var(--blue-700); }
+.article h1 { font-size: clamp(1.9rem, 6vw, 2.8rem); }
+.article .lead { max-width: none; }
+.art-img { width: 100%; height: auto; border-radius: var(--radius-lg); margin: 8px 0 24px; box-shadow: 0 8px 24px rgba(16, 40, 74, .12); }
+.article img[width="640"] { max-width: 260px; box-shadow: none; mix-blend-mode: multiply; }
+.article ol { padding-left: 1.3em; }
+.article ol li { margin-bottom: .5em; }
+.steps { list-style: decimal; }
+.steps h3 { margin: 0 0 .2em; font-size: 1.15rem; }
+.steps p { margin: 0 0 .6em; color: var(--slate); }
+.facts-list { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 14px 20px; }
+.facts-list p { margin: .4em 0; }
+.cta-box { margin: 40px 0 8px; background: var(--blue-50); border-radius: var(--radius-lg); padding: 24px; }
+.cta-box h2 { margin-top: 0; }
+.more-reads ul { padding-left: 1.2em; }
+.article .never { margin-bottom: 1.2em; }

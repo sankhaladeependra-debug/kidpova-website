@@ -235,3 +235,8 @@ body.home [lang="hi"] { font-family: "Noto Sans Devanagari", "Nirmala UI", "Kohi
 .cta-box h2 { margin-top: 0; }
 .more-reads ul { padding-left: 1.2em; }
 .article .never { margin-bottom: 1.2em; }
+
+/* Language switch (English <-> हिंदी) */
+.lang-switch { font-family: var(--font-display); font-weight: 700; color: var(--blue-700); text-decoration: none; padding: 10px 8px; white-space: nowrap; }
+.lang-switch:hover { text-decoration: underline; color: var(--ink); }
+.hi-page .tag { font-size: .8rem; }

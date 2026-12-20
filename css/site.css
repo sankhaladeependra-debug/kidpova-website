@@ -164,6 +164,10 @@ body.home [lang="hi"] { font-family: "Noto Sans Devanagari", "Nirmala UI", "Kohi
 .site-footer .wm { color: var(--cloud); font-size: 2rem; }
 .site-footer a { color: var(--cloud); display: inline-block; padding: 8px 0; }
 .site-footer .row span { padding: 8px 0; }
+.site-footer .social { display: flex; gap: 12px; }
+.site-footer .social a { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border-radius: 50%; background: rgba(255,255,255,.14); }
+.site-footer .social a:hover { background: rgba(255,255,255,.28); }
+.site-footer .social svg { width: 26px; height: 26px; }
 .site-footer .row { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: .95rem; }
 
 /* Simple pages (privacy, 404) */
@@ -188,7 +192,7 @@ body.home [lang="hi"] { font-family: "Noto Sans Devanagari", "Nirmala UI", "Kohi
   .split .life-cards { grid-template-columns: 1fr; }
   .split { grid-template-columns: .8fr 1.2fr; gap: 56px; }
   .split .art { width: 100%; max-width: 320px; }
-  .site-footer .wrap { grid-template-columns: auto 1fr; align-items: center; }
+  .site-footer .wrap { grid-template-columns: auto auto 1fr; align-items: center; }
   .site-footer .row { justify-content: flex-end; }
 }
 /* For parents: worry, then what the app does */
